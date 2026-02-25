@@ -33,8 +33,9 @@ Welcome to the loginSystem wiki!
 <img width="846" height="236" alt="UpdateApplication" src="https://github.com/user-attachments/assets/d86f3c3f-c700-4ea9-84e6-840cffa375f1" />
 
 ***
+<img width="1176" height="294" alt="Delete Job" src="https://github.com/user-attachments/assets/f7dcd93e-e602-4cf0-a306-dd3efbd0ed9c" />
 
-
+<img width="1172" height="301" alt="Reset Password" src="https://github.com/user-attachments/assets/58d59a9e-4cc9-4fe4-9d87-86eddc053500" />
 
 
 
