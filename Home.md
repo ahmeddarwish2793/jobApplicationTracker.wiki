@@ -5,3 +5,17 @@ Welcome to the loginSystem wiki!
 ***
 ### Activity Diagram - Add Application
 <img width="572" height="265" alt="Screenshot 2026-02-25 at 10 32 14 AM" src="https://github.com/user-attachments/assets/eff17874-fae8-4da5-ba51-7ab76f881fe6" />
+
+
+***
+### Activity Diagram - View Applications
+<img width="728" height="355" alt="Screenshot 2026-02-25 at 10 34 03 AM" src="https://github.com/user-attachments/assets/6e4c0f73-5777-423e-9a65-36f678fde186" />
+
+
+***
+### Activity Diagram - Logout
+<img width="644" height="338" alt="Screenshot 2026-02-25 at 10 35 05 AM" src="https://github.com/user-attachments/assets/dafb6a6b-1917-4ef3-ac41-f0ff0be9fe15" />
+
+
+***
+
