@@ -24,9 +24,12 @@ Welcome to the loginSystem wiki!
 <img width="748" height="223" alt="login" src="https://github.com/user-attachments/assets/d2af3209-0e04-4828-966e-12ee00dadffe" />
 
 
+
 ***
+
+
 ### Activity Diagram - Register
-<img width="736" height="391" alt="Register" src="https://github.com/user-attachments/assets/e7d570db-a330-4ac8-8a67-3e1cc219ede9" />
+<img width="736" height="223" alt="Register" src="https://github.com/user-attachments/assets/e7d570db-a330-4ac8-8a67-3e1cc219ede9" />
 
 
 ***
