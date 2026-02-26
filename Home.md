@@ -38,7 +38,8 @@ Welcome to the loginSystem wiki!
 
 ***
 ### Activity Diagram - Reset Password
-<img width="1172" height="301" alt="Reset Password" src="https://github.com/user-attachments/assets/58d59a9e-4cc9-4fe4-9d87-86eddc053500" />
+
+<img width="1170" height="299" alt="Screenshot 2026-02-26 110749" src="https://github.com/user-attachments/assets/893c30df-5af9-4e6d-869b-731e7b97ddc8" />
 
 
 
